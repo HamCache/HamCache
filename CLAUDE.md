@@ -21,6 +21,7 @@ The static home page of HamCache at https://www.hamcache.work/. It introduces tw
 
 ## Rules
 
+- Write commit messages as `<type>(<scope>): <subject>`, such as `fix(site): show the copy error`. The type is `feat`, `fix`, `perf`, `refactor`, `docs`, `test`, `build`, `ci` or `chore`.
 - Work and push on `main`. A push to `main` checks and deploys through `.github/workflows/site.yml`.
 - Every visitor starts on the light blue theme, whatever their system prefers. The button in the header switches to dark, and the browser remembers it.
 - State only what the project's own README or documentation says. Pirap is in development and has no licence, so never call it released or open source. Do not write version numbers of axum-autodoc that go stale with each release.
@@ -30,4 +31,4 @@ The static home page of HamCache at https://www.hamcache.work/. It introduces tw
 ## Hosting
 
 - GitHub Pages, built by GitHub Actions. The custom domain is a setting of the repository, so there is no `CNAME` file.
-- DNS is in Cloudflare: `www` is a CNAME to `hamcache.github.io`, DNS only. The bare `hamcache.work` still points to Vercel, which redirects to `www`.
+- DNS is in Cloudflare: `www` and the bare `hamcache.work` are both CNAMEs to `hamcache.github.io`, DNS only. GitHub Pages redirects the bare name to `www`.

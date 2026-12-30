@@ -347,20 +347,20 @@ document.addEventListener('DOMContentLoaded', () => {
 </head>
 <body>
 <div class="work">
-<header data-status="doing" data-stage="build" data-playbook="feature" data-updated="2026-12-30" data-handoff="">
+<header data-status="done" data-stage="maintain" data-playbook="feature" data-updated="2026-12-30" data-handoff="">
   <div class="top"><a class="back" href="../index.html">← หน้าโปรเจ็ค</a></div>
   <h1>หน้าหลัก HamCache</h1>
-  <p class="meta"><span class="badge doing">กำลังทำ</span> feature · 2026-12-30</p>
+  <p class="meta"><span class="badge done">เสร็จ</span> feature · 2026-12-30</p>
   <nav aria-label="หัวข้อในหน้านี้">
     <a href="#frame">ภาพรวม</a>
     <a href="#decisions">การตัดสินใจ</a>
-    <a href="#design" class="empty">การออกแบบ<span class="sr"> · ยังว่าง</span></a>
-    <a href="#try" class="empty">ลองใช้<span class="sr"> · ยังว่าง</span></a>
-    <a href="#verify" class="empty">หลักฐาน<span class="sr"> · ยังว่าง</span></a>
-    <a href="#next" class="empty">ส่งมอบและขั้นต่อไป<span class="sr"> · ยังว่าง</span></a>
+    <a href="#design">การออกแบบ</a>
+    <a href="#try">ลองใช้</a>
+    <a href="#verify">หลักฐาน</a>
+    <a href="#next">ส่งมอบและขั้นต่อไป</a>
     <details>
     <summary>ข้อมูลประกอบ</summary>
-    <a href="#context" class="empty">บริบท<span class="sr"> · ยังว่าง</span></a>
+    <a href="#context">บริบท</a>
     <a href="#glossary" class="empty">คำศัพท์<span class="sr"> · ยังว่าง</span></a>
     <a href="#units">งานย่อย</a>
     <a href="#tests">การทดสอบ</a>
@@ -372,14 +372,24 @@ document.addEventListener('DOMContentLoaded', () => {
 <section id="frame">
   <h2>ภาพรวม</h2>
   <p class="lead">คนที่เปิด www.hamcache.work เห็นว่า HamCache ทำอะไร และกดไปที่ axum-autodoc กับ Pirap ได้ ทั้งภาษาอังกฤษและไทย</p>
-  <ol class="stages" data-stages aria-label="ขั้นของงาน"><li class="done"><span>ความต้องการ</span></li><li class="done"><span>ออกแบบ</span></li><li class="done"><span>วางแผน</span></li><li class="now" aria-current="step"><span>สร้าง</span></li><li><span>ทดสอบและรีวิว</span></li><li><span>ส่งมอบ</span></li><li><span>ดูแลต่อ</span></li></ol>
-  <details class="talk" data-next><summary>ทำขั้นสร้างต่อใน session ใหม่</summary><pre class="prompt"><code>ทำงานในโปรเจ็คนี้ต่อ อ่าน .hamcache/history/hamcache-home/plan.html ให้จบก่อน งานอยู่ขั้นสร้าง: สรุปสั้นๆ ว่าถึงไหนแล้วและเหลืออะไร แล้วทำต่อจากงานย่อยแรกที่ยังไม่เสร็จ</code></pre></details>
-  <p><span class="pips" data-gate-pips aria-hidden="true"><i data-status="todo"></i><i data-status="todo"></i><i data-status="todo"></i><i data-status="todo"></i><i data-status="todo"></i><i data-status="todo"></i><i data-status="todo"></i></span> การทดสอบที่ผ่าน <b data-gate-count>0/7</b></p>
+  <ol class="stages" data-stages aria-label="ขั้นของงาน"><li class="done"><span>ความต้องการ</span></li><li class="done"><span>ออกแบบ</span></li><li class="done"><span>วางแผน</span></li><li class="done"><span>สร้าง</span></li><li class="done"><span>ทดสอบและรีวิว</span></li><li class="done"><span>ส่งมอบ</span></li><li class="now" aria-current="step"><span>ดูแลต่อ</span></li></ol>
+  <details class="talk" data-next><summary>คุยเรื่องงานนี้ต่อใน session ใหม่</summary><pre class="prompt"><code>ผมอยากคุยต่อเรื่องงานที่เสร็จแล้วในโปรเจ็คนี้ อ่าน .hamcache/history/hamcache-home/plan.html ให้จบก่อน แล้วสรุปสั้นๆ ว่างานนี้ทำอะไรไป ผลเป็นอย่างไร และเหลืออะไรค้าง จากนั้นถามผมว่าอยากทำอะไรต่อ อย่าเพิ่งแก้ไฟล์จนกว่าผมจะบอก</code></pre></details>
+  <p><span class="pips" data-gate-pips aria-hidden="true"><i data-status="pass"></i><i data-status="pass"></i><i data-status="pass"></i><i data-status="pass"></i><i data-status="pass"></i><i data-status="pass"></i><i data-status="pass"></i></span> การทดสอบที่ผ่าน <b data-gate-count>7/7</b></p>
   <div class="frame">
     <div><b>Goal</b><span>สร้างหน้าหลัก HamCache ใหม่ทั้งหมด โทนฟ้าอ่อน แสดงงาน public 2 ตัว แล้ว deploy บน GitHub Pages ที่ https://www.hamcache.work/</span></div>
     <div><b>Smallest change</b><span>เว็บ static หน้าเดียวสองภาษา ไฟล์ SEO/GEO/AEO, GitHub Actions ชุดเดียว และการตั้งค่า git ของ repo HamCache/HamCache</span></div>
     <div><b>Done check</b><span>https://www.hamcache.work/ ตอบ 200 ด้วยหน้าใหม่ที่ลิงก์ทั้ง 2 งาน, CI ผ่าน, structured data/sitemap/robots/llms.txt ตรวจผ่าน, Lighthouse SEO 100</span></div>
   </div>
+  <h3>สิ่งที่เปลี่ยน</h3>
+  <div class="compare">
+    <div><b>ก่อน</b><p>โดเมนหลักเป็นเว็บเดิมที่ไม่ได้พูดถึง axum-autodoc และ Pirap</p></div>
+    <div><b>หลัง</b><p>โดเมนหลักแนะนำสองโปรเจกต์เป็นอังกฤษและไทย เริ่มที่ธีมสว่างและสลับเป็นมืดได้</p></div>
+  </div>
+  <ul>
+    <li>หน้าอังกฤษที่ <code>/</code> และหน้าไทยที่ <code>/th/</code></li>
+    <li>ข้อมูลสำหรับ Google และ AI: JSON-LD, คำถามคำตอบ, sitemap, robots.txt และ llms.txt</li>
+    <li>push ขึ้น <code>main</code> แล้วระบบตรวจและ deploy ให้เอง</li>
+  </ul>
 </section>
 
 <section id="decisions">
@@ -414,7 +424,8 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="q" id="q5">
       <p><b>Q5</b> · DNS ต้องเปลี่ยนอะไรบ้าง</p>
       <p class="advice"><b>แนะนำ</b> เปลี่ยนเฉพาะ www ไป hamcache.github.io หลัง deploy ครั้งแรกสำเร็จ</p>
-      <p class="answer"><b>เลือก</b> เปลี่ยน CNAME ของ <code>www</code> จาก <code>31530624ff4f36e9.vercel-dns-017.com</code> เป็น <code>hamcache.github.io</code> เพราะ URL ที่ขอใช้ไม่ได้ถ้าไม่เปลี่ยน ระเบียน <code>hamcache.work</code> ยังชี้ Vercel ซึ่ง redirect มา www อยู่แล้ว จึงไม่แตะ <span class="who">Claude</span></p>
+      <p class="answer"><b>เลือก</b> เปลี่ยน CNAME ของ <code>www</code> เป็น <code>hamcache.github.io</code> เพราะ URL ที่ขอใช้ไม่ได้ถ้าไม่เปลี่ยน ระเบียน <code>hamcache.work</code> ยังชี้ Vercel ซึ่ง redirect มา www อยู่แล้ว จึงไม่แตะ <span class="who">Claude</span></p>
+      <p class="replaced" data-part="replaced">ข้อนี้ถูกแทนด้วย <a href="#q7">Q7</a></p>
     </div>
   </div>
   <div class="round">
@@ -426,36 +437,58 @@ document.addEventListener('DOMContentLoaded', () => {
       <p class="replaces"><b>แทนข้อ</b> <a href="#q3">Q3</a></p>
     </div>
   </div>
+  <div class="round">
+    <h3>รอบ 3 · โดเมน hamcache.work ที่ไม่มี www</h3>
+    <div class="q" id="q7">
+      <p><b>Q7</b> · hamcache.work ที่ไม่มี www ควรชี้ไปไหน</p>
+      <p class="answer"><b>เลือก</b> ชี้ทั้ง <code>www</code> และ <code>hamcache.work</code> ไป <code>hamcache.github.io</code> แล้วให้ GitHub Pages ส่งต่อ <code>hamcache.work</code> ไป <code>www</code> ไม่ใช้ Vercel อีก <span class="who">ผู้ใช้</span></p>
+      <p class="replaces"><b>แทนข้อ</b> <a href="#q5">Q5</a></p>
+    </div>
+  </div>
 </section>
 
 <section id="design">
   <h2>การออกแบบ</h2>
-  <p class="empty-note">ข้าม · งานนี้ไม่มีแบบร่างหรือแผนภาพ</p>
+  <figure class="draft"><figcaption><b>หน้าหลัก</b> <a href="drafts/home.html">drafts/home.html</a></figcaption><div class="screen"><iframe src="drafts/home.html" title="ร่างหน้าหลัก HamCache" loading="lazy"></iframe></div></figure>
+  <p>เนื้อหาอยู่ที่ <code>src/content.ts</code> ที่เดียว <code>build.ts</code> อ่านแล้วสร้างหน้าอังกฤษ หน้าไทย JSON-LD, <code>sitemap.xml</code> และ <code>llms.txt</code> ลง <code>dist/</code> จากนั้น GitHub Actions ตรวจและส่งขึ้น GitHub Pages</p>
 </section>
 
 <section id="try">
   <h2>ลองใช้</h2>
-  <p class="empty-note">ยังว่าง · จะมีหลังขั้นสร้าง</p>
+  <ol>
+    <li>เปิด <a href="https://www.hamcache.work/">www.hamcache.work</a> จะเห็นหน้าโทนฟ้าอ่อนกับการ์ดของ axum-autodoc และ Pirap</li>
+    <li>กดรูปพระจันทร์ที่หัวเว็บ หน้าจะเปลี่ยนเป็นธีมมืด เปิดใหม่แล้วยังเป็นธีมเดิม</li>
+    <li>กด “ภาษาไทย” จะไปที่ <code>/th/</code></li>
+  </ol>
 </section>
 
 <section id="verify">
   <h2>หลักฐาน</h2>
-  <p class="empty-note">ยังว่าง · จะมีหลังขั้นทดสอบและรีวิว</p>
+  <p><span class="badge">VERIFIED</span> <code>https://www.hamcache.work/</code> ตอบ 200 ด้วยหน้าใหม่ ผ่าน 7 จาก 7 ด่าน</p>
+  <ul>
+    <li>หน้าอังกฤษ หน้าไทย <code>robots.txt</code>, <code>sitemap.xml</code>, <code>llms.txt</code> และรูปทุกไฟล์ตอบ 200 ส่วนที่อยู่ที่ไม่มีจริงตอบ 404</li>
+    <li><code>http://</code> และ <code>hamcache.work</code> ส่งต่อไป <code>https://www.hamcache.work/</code></li>
+    <li>Lighthouse บนเว็บจริงได้ 100 ทุกหมวดทั้งสองภาษา</li>
+    <li>ยังไม่ได้ตรวจ: Rich Results Test ของ Google และการอ่านด้วย screen reader จริง</li>
+  </ul>
 </section>
 
 <section id="next">
   <h2>ส่งมอบและขั้นต่อไป</h2>
-  <p class="empty-note">ยังว่าง · จะมีในขั้นส่งมอบ</p>
+  <ul>
+    <li>ส่งมอบแล้วบน <code>main</code> ของ <code>HamCache/HamCache</code> และเว็บจริง</li>
+    <li><code>www.pirap.hamcache.work</code> และ <code>www.axum-autodoc.hamcache.work</code> ส่งต่อได้ทาง <code>http://</code> แต่ยังไม่มีใบรับรองสำหรับ <code>https://</code></li>
+  </ul>
 </section>
 
 <section id="context">
   <h2>บริบท</h2>
-  <p class="empty-note">ข้าม · ไม่ได้บันทึกบริบท</p>
+  <p>ก่อนงานนี้ repo <code>HamCache/HamCache</code> ว่างเปล่า และ <code>www.hamcache.work</code> เป็นเว็บเดิมบน Vercel เว็บของ axum-autodoc และ Pirap อยู่บน GitHub Pages แล้ว งานนี้จึงใช้ action ชุดเดียวกัน</p>
 </section>
 
 <section id="glossary">
   <h2>คำศัพท์</h2>
-  <p class="empty-note">ยังว่าง · จะมีเมื่อมีคำใหม่</p>
+  <p class="empty-note">ข้าม · ไม่มีคำใหม่ที่ต้องนิยาม</p>
 </section>
 
 <section id="units">
@@ -464,9 +497,9 @@ document.addEventListener('DOMContentLoaded', () => {
   <table>
     <thead><tr><th>#</th><th>งาน</th><th>รอ</th><th>ไฟล์</th><th>ตรวจด้วย</th><th>สถานะ</th></tr></thead>
     <tbody>
-      <tr><td>U1</td><td>หน้าเว็บอังกฤษและไทย พร้อม JSON-LD, sitemap, robots, llms.txt และ 404</td><td>-</td><td><code>src/, public/, build.ts</code></td><td>bun run build ผ่าน และ bun test ผ่าน</td><td><span class="badge doing">doing</span></td></tr>
-      <tr><td>U2</td><td>Git, CI และ workflow deploy บน main</td><td>U1</td><td><code>.github/, .gitignore, README.md, CLAUDE.md</code></td><td>workflow บน GitHub เขียวทุก job</td><td><span class="badge">todo</span></td></tr>
-      <tr><td>U3</td><td>เปิด GitHub Pages, ชี้ DNS ของ www และบังคับ HTTPS</td><td>U2</td><td>-</td><td>https://www.hamcache.work/ ตอบ 200 จาก GitHub.com</td><td><span class="badge">todo</span></td></tr>
+      <tr><td>U1</td><td>หน้าเว็บอังกฤษและไทย พร้อม JSON-LD, sitemap, robots, llms.txt และ 404</td><td>-</td><td><code>src/, public/, build.ts</code></td><td>bun run build ผ่าน และ bun test ผ่าน</td><td><span class="badge done">done</span></td></tr>
+      <tr><td>U2</td><td>Git, CI และ workflow deploy บน main</td><td>U1</td><td><code>.github/, .gitignore, README.md, CLAUDE.md</code></td><td>workflow บน GitHub เขียวทุก job</td><td><span class="badge done">done</span></td></tr>
+      <tr><td>U3</td><td>เปิด GitHub Pages, ชี้ DNS ของ www และบังคับ HTTPS</td><td>U2</td><td>-</td><td>https://www.hamcache.work/ ตอบ 200 จาก GitHub.com</td><td><span class="badge done">done</span></td></tr>
     </tbody>
   </table>
   </div>
@@ -474,18 +507,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <section id="tests">
   <h2 id="tests-title">การทดสอบ</h2>
-  <p class="meta">การทดสอบที่ผ่าน <b data-gate-count>0/7</b></p>
+  <p class="meta">การทดสอบที่ผ่าน <b data-gate-count>7/7</b></p>
   <div class="table-wrap" tabindex="0" role="region" aria-labelledby="tests-title">
   <table>
     <thead><tr><th>#</th><th>พิสูจน์อะไร</th><th>ชั้น</th><th>วิธี</th><th>ผ่านเมื่อ</th><th>สถานะ</th><th>หลักฐาน</th></tr></thead>
     <tbody>
-      <tr data-gate="T1" data-status="todo"><td>T1</td><td>typecheck, build, HTML ถูกต้อง และเทสต์ผ่าน</td><td>integration</td><td>bun run check</td><td>exit 0</td><td class="gate-status"><b>todo</b></td><td></td></tr>
-      <tr data-gate="T2" data-status="todo"><td>T2</td><td>เทสต์จับของพังได้จริง (mutation)</td><td>mutation</td><td>ทำ dist ให้พังทีละแบบแล้วรันเทสต์</td><td>เทสต์ล้มทุกแบบ</td><td class="gate-status"><b>todo</b></td><td></td></tr>
-      <tr data-gate="T3" data-status="todo"><td>T3</td><td>ไม่มีคอมเมนต์เกินจำเป็นในโค้ด</td><td>static</td><td>comments.py --check</td><td>exit 0</td><td class="gate-status"><b>todo</b></td><td></td></tr>
-      <tr data-gate="T4" data-status="todo"><td>T4</td><td>ผู้ตรวจอิสระรีวิวโค้ดและเนื้อหา</td><td>review</td><td>hamcache:review</td><td>ไม่มีข้อบกพร่องที่ยืนยันแล้วค้างอยู่</td><td class="gate-status"><b>todo</b></td><td></td></tr>
-      <tr data-gate="T5" data-status="todo"><td>T5</td><td>หน้าจริงดูถูกต้องที่ 375, 768 และ 1440 px ทั้งสองภาษา</td><td>look</td><td>ภาพหน้าจอของ build</td><td>ไม่มีข้อความล้นหรือทับกัน</td><td class="gate-status"><b>todo</b></td><td></td></tr>
-      <tr data-gate="T6" data-status="todo"><td>T6</td><td>https://www.hamcache.work/ เป็นหน้าใหม่ ลิงก์ทั้ง 2 งาน ไฟล์ SEO ครบ และ CI เขียว</td><td>production</td><td>curl ทุก URL บนโดเมนจริง และ gh run list</td><td>200 ทุกไฟล์, run ล่าสุดเป็น success</td><td class="gate-status"><b>todo</b></td><td></td></tr>
-      <tr data-gate="T7" data-status="todo"><td>T7</td><td>Lighthouse SEO 100 และหมวดอื่นไม่ต่ำกว่า 95</td><td>production</td><td>lighthouse.sh https://www.hamcache.work/</td><td>SEO 100, ที่เหลือ 95 ขึ้นไป</td><td class="gate-status"><b>todo</b></td><td></td></tr>
+      <tr data-gate="T1" data-status="pass"><td>T1</td><td>typecheck, build, HTML ถูกต้อง และเทสต์ผ่าน</td><td>integration</td><td>bun run check</td><td>exit 0</td><td class="gate-status"><b>pass</b></td><td><code>bun run check</code> · exit 0 · 2026-12-30 17:47 · <code>0 fail / 56 expect() calls / Ran 16 tests across 1 file. [8.00ms]</code></td></tr>
+      <tr data-gate="T2" data-status="pass"><td>T2</td><td>เทสต์จับของพังได้จริง (mutation)</td><td>mutation</td><td>ทำ dist ให้พังทีละแบบแล้วรันเทสต์</td><td>เทสต์ล้มทุกแบบ</td><td class="gate-status"><b>pass</b></td><td>ทำให้พัง 15 แบบ (ไฟล์หาย, canonical ผิด, hreflang หาย, FAQ ไม่ตรง, sitemap ขาด, สีจางเกิน, ธีมตามระบบ ฯลฯ) เทสต์ล้มทั้ง 15 แบบ <span class="who">บันทึกเอง ไม่ได้มาจากการรันคำสั่ง</span></td></tr>
+      <tr data-gate="T3" data-status="pass"><td>T3</td><td>ไม่มีคอมเมนต์เกินจำเป็นในโค้ด</td><td>static</td><td>comments.py --check</td><td>exit 0</td><td class="gate-status"><b>pass</b></td><td><code>python3 ~/.claude/plugins/cache/claude-plugin/hamcache/0.1.4/skills/autopilot/scripts/comments.py --check build.ts serve.ts src/content.ts src/page.ts src/markup.ts src/structured-data.ts src/crawler…</code> · exit 0 · 2026-12-30 17:47 · <code>-- 0 comment(s) in 11 file(s)</code></td></tr>
+      <tr data-gate="T4" data-status="pass"><td>T4</td><td>ผู้ตรวจอิสระรีวิวโค้ดและเนื้อหา</td><td>review</td><td>hamcache:review</td><td>ไม่มีข้อบกพร่องที่ยืนยันแล้วค้างอยู่</td><td class="gate-status"><b>pass</b></td><td>ผู้ตรวจอิสระ 3 ราย: ความปลอดภัยไม่พบปัญหา, โค้ดพบ 1 จุดระดับ low (ปุ่มคัดลอกบน http) แก้แล้วและยืนยันด้วย probe, ข้อเท็จจริงพบ 9 จุดกับสำนวน 6 จุด แก้แล้ว <span class="who">บันทึกเอง ไม่ได้มาจากการรันคำสั่ง</span></td></tr>
+      <tr data-gate="T5" data-status="pass"><td>T5</td><td>หน้าจริงดูถูกต้องที่ 375, 768 และ 1440 px ทั้งสองภาษา</td><td>look</td><td>ภาพหน้าจอของ build</td><td>ไม่มีข้อความล้นหรือทับกัน</td><td class="gate-status"><b>pass</b></td><td>ดูภาพหน้าจอที่ 375, 768 และ 1280 px และผู้ตรวจวัด 8 ความกว้างจาก 320 ถึง 1440 px ใน Chromium กับ WebKit ไม่มีส่วนล้น กดปุ่มธีมจริงแล้วสลับและจำค่าข้ามหน้า <span class="who">บันทึกเอง ไม่ได้มาจากการรันคำสั่ง</span></td></tr>
+      <tr data-gate="T6" data-status="pass"><td>T6</td><td>https://www.hamcache.work/ เป็นหน้าใหม่ ลิงก์ทั้ง 2 งาน ไฟล์ SEO ครบ และ CI เขียว</td><td>production</td><td>curl ทุก URL บนโดเมนจริง และ gh run list</td><td>200 ทุกไฟล์, run ล่าสุดเป็น success</td><td class="gate-status"><b>pass</b></td><td><code>bash /private/tmp/claude-501/s/979747541263/scratchpad/live.sh</code> · exit 0 · 2026-12-30 17:55 · <code>http://hamcache.work/ -&gt; 200 https://www.hamcache.work/ / https://hamcache.work/ -&gt; 200 https://www.hamcache.work/ / last Site run: success</code></td></tr>
+      <tr data-gate="T7" data-status="pass"><td>T7</td><td>Lighthouse SEO 100 และหมวดอื่นไม่ต่ำกว่า 95</td><td>production</td><td>lighthouse.sh https://www.hamcache.work/</td><td>SEO 100, ที่เหลือ 95 ขึ้นไป</td><td class="gate-status"><b>pass</b></td><td>Lighthouse 13.9.1 แบบ mobile บน https://www.hamcache.work/ และ /th/ ได้ Performance, Accessibility, Best Practices และ SEO 100 ทุกหมวด <span class="who">บันทึกเอง ไม่ได้มาจากการรันคำสั่ง</span></td></tr>
     </tbody>
   </table>
   </div>
