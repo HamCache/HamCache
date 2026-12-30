@@ -1,0 +1,11 @@
+{
+  "name": "www-redirect",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-30",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "www.pirap.hamcache.work", "custom_domain": true },
+    { "pattern": "www.axum-autodoc.hamcache.work", "custom_domain": true }
+  ]
+}

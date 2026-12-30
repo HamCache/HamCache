@@ -347,7 +347,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </head>
 <body>
 <div class="work">
-<header data-status="done" data-stage="maintain" data-playbook="feature" data-updated="2026-12-30" data-handoff="">
+<header data-status="done" data-stage="maintain" data-playbook="feature" data-updated="2026-12-30" data-handoff="2026-12-30-1758-www-project-redirects.md">
   <div class="top"><a class="back" href="../index.html">← หน้าโปรเจ็ค</a></div>
   <h1>หน้าหลัก HamCache</h1>
   <p class="meta"><span class="badge done">เสร็จ</span> feature · 2026-12-30</p>
@@ -365,6 +365,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <a href="#units">งานย่อย</a>
     <a href="#tests">การทดสอบ</a>
     </details>
+    <a href="#handoffs">เอกสารส่งต่อ <span class="count plain">1</span></a>
   </nav>
 </header>
 <main>
@@ -477,13 +478,14 @@ document.addEventListener('DOMContentLoaded', () => {
   <h2>ส่งมอบและขั้นต่อไป</h2>
   <ul>
     <li>ส่งมอบแล้วบน <code>main</code> ของ <code>HamCache/HamCache</code> และเว็บจริง</li>
-    <li><code>www.pirap.hamcache.work</code> และ <code>www.axum-autodoc.hamcache.work</code> ส่งต่อได้ทาง <code>http://</code> แต่ยังไม่มีใบรับรองสำหรับ <code>https://</code></li>
+    <li><code>www.pirap.hamcache.work</code> และ <code>www.axum-autodoc.hamcache.work</code> ส่งต่อไปเว็บหลักของแต่ละโปรเจกต์ผ่าน Cloudflare Worker <code>www-redirect</code> ทั้ง <code>http://</code> และ <code>https://</code></li>
   </ul>
 </section>
 
 <section id="context">
   <h2>บริบท</h2>
   <p>ก่อนงานนี้ repo <code>HamCache/HamCache</code> ว่างเปล่า และ <code>www.hamcache.work</code> เป็นเว็บเดิมบน Vercel เว็บของ axum-autodoc และ Pirap อยู่บน GitHub Pages แล้ว งานนี้จึงใช้ action ชุดเดียวกัน</p>
+  <div class="handoffs" id="handoffs" data-handoffs><h3>เอกสารส่งต่อ</h3><p class="meta">บันทึกที่ session หนึ่งเขียนไว้ให้ session ถัดไปทำต่อ ใหม่สุดอยู่บน</p><ul><li><a href="handoffs/2026-12-30-1758-www-project-redirects.md">30 ธ.ค. 17:58 · www project redirects</a></li></ul></div>
 </section>
 
 <section id="glossary">

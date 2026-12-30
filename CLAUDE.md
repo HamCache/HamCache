@@ -11,6 +11,7 @@ The static home page of HamCache at https://www.hamcache.work/. It introduces tw
 - `src/style.css`, `src/theme.js`, `src/copy.js`, `src/mascot.svg`: put inline by `build.ts`; `404.html` gets only the style and the theme script
 - `public/`: files copied as they are (fonts, images, icons)
 - `test/site.test.ts`: checks the built `dist/`, so build first
+- `workers/www-redirect/`: the Cloudflare Worker that redirects the `www` names of both projects, tested by `test/www-redirect.test.ts`
 - `.hamcache/history/hamcache-home/drafts/home.html`: the design draft of the page
 - `.hamcache/design/assets/social/social.html`: the source of `public/images/social-*.png`, a 1200×630 screenshot of it in headless Chrome (`#th` for Thai). It has its own copy of the heading
 
@@ -32,3 +33,5 @@ The static home page of HamCache at https://www.hamcache.work/. It introduces tw
 
 - GitHub Pages, built by GitHub Actions. The custom domain is a setting of the repository, so there is no `CNAME` file.
 - DNS is in Cloudflare: `www` and the bare `hamcache.work` are both CNAMEs to `hamcache.github.io`, DNS only. GitHub Pages redirects the bare name to `www`.
+- `www.pirap.hamcache.work` and `www.axum-autodoc.hamcache.work` are Custom Domains of the Worker `www-redirect`, because GitHub Pages issues no certificate for them. A push does not deploy the Worker: run `bunx wrangler deploy` in `workers/www-redirect/`.
+- Each of those two names needs its own CAA record, `0 issue "pki.goog"`. Without it the certificate authority reads the CAA of `hamcache.github.io` through the parent name, which does not allow Google, and Cloudflare cannot issue or renew the certificate.
