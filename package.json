@@ -1,0 +1,17 @@
+{
+  "name": "hamcache-home",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build.ts",
+    "dev": "bun build.ts && bun serve.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "html-validate \"dist/**/*.html\"",
+    "check": "bun run typecheck && bun run build && bun run validate && bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "1.5.0",
+    "html-validate": "11.30.0",
+    "typescript": "7.1.2"
+  }
+}

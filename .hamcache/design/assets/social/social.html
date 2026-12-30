@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<title>HamCache social image</title>
+<style>
+@font-face { font-family: P; font-weight: 600; src: url(../../../../public/fonts/ibm-plex-sans-thai-latin-600-normal.woff2); unicode-range: U+0000-00FF; }
+@font-face { font-family: P; font-weight: 600; src: url(../../../../public/fonts/ibm-plex-sans-thai-thai-600-normal.woff2); unicode-range: U+0E01-0E5B; }
+body { margin: 0; width: 1200px; height: 630px; position: relative; overflow: hidden; background: #cbe9fd; color: #0f2438; font: 600 34px/1.4 P; }
+h1 { position: absolute; left: 72px; top: 150px; width: 640px; margin: 0; font-size: 80px; line-height: 1.12; letter-spacing: -1.5px; }
+:lang(th) h1 { font-size: 72px; line-height: 1.35; letter-spacing: 0; }
+.brand { position: absolute; left: 72px; top: 60px; font-size: 40px; }
+.url { position: absolute; left: 72px; bottom: 60px; }
+.mascot { position: absolute; right: 40px; bottom: 0; width: 540px; }
+</style>
+<div class="brand">HamCache</div>
+<h1></h1>
+<div class="url">www.hamcache.work</div>
+<img class="mascot" src="../../../../src/mascot.svg" alt="">
+<script>
+const thai = location.hash === "#th";
+document.documentElement.lang = thai ? "th" : "en";
+document.querySelector("h1").textContent = thai ? "เครื่องมือสำหรับสร้างและทดสอบ API" : "Tools for building and testing APIs";
+</script>
+</html>

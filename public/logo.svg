@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HamCache">
+<rect width="64" height="64" rx="14" fill="#cbe9fd"/>
+<path d="M17 9l12 7-9 5zM47 9l-12 7 9 5z" fill="#38a3e8"/>
+<path d="M13 20L5.5 33 13 46M51 20l7.5 13L51 46" fill="none" stroke="#0f2438" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="32" cy="33" rx="17.5" ry="14.5" fill="#7cc7f7"/>
+<ellipse cx="26.5" cy="33" rx="2.8" ry="5" fill="#0f2438"/><ellipse cx="37.5" cy="33" rx="2.8" ry="5" fill="#0f2438"/>
+</svg>

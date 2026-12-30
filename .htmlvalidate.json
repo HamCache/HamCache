@@ -1,0 +1,23 @@
+{
+  "extends": [
+    "html-validate:recommended"
+  ],
+  "rules": {
+    "long-title": [
+      "error",
+      {
+        "maxlength": 60
+      }
+    ],
+    "no-trailing-whitespace": "off",
+    "no-inline-style": "error",
+    "prefer-native-element": [
+      "error",
+      {
+        "exclude": [
+          "region"
+        ]
+      }
+    ]
+  }
+}

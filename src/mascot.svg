@@ -1,0 +1,8 @@
+<svg class="mascot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" aria-hidden="true">
+<path d="M150 44Q146 26 163 34L262 92 176 142Q164 148 162 134ZM410 44Q414 26 397 34L298 92 384 142Q396 148 398 134Z" fill="#38a3e8"/>
+<path d="M92 150L24 280 92 410M468 150L536 280 468 410" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="280" cy="286" rx="176" ry="176" fill="#7cc7f7"/>
+<ellipse cx="280" cy="308" rx="112" ry="82" fill="#a9dbfb"/>
+<ellipse cx="238" cy="308" rx="17" ry="34" fill="#0f2438"/><ellipse cx="322" cy="308" rx="17" ry="34" fill="#0f2438"/>
+<circle cx="196" cy="206" r="13" fill="#0f2438"/><circle cx="364" cy="206" r="13" fill="#0f2438"/>
+</svg>
